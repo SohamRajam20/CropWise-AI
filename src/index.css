@@ -1,0 +1,159 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* AI-Based Crop Recommendation System - Agricultural Design System
+All colors MUST be HSL for Government of Jharkhand project.
+*/
+
+@layer base {
+  :root {
+    /* Agricultural Theme Colors */
+    --background: 48 20% 97%;
+    --foreground: 120 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 120 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 120 25% 15%;
+
+    /* Deep Forest Green - Primary Agricultural Color */
+    --primary: 85 45% 25%;
+    --primary-foreground: 0 0% 98%;
+
+    /* Earth Brown - Secondary */
+    --secondary: 25 35% 85%;
+    --secondary-foreground: 85 45% 25%;
+
+    /* Golden Harvest - Accent */
+    --accent: 45 85% 75%;
+    --accent-foreground: 85 45% 25%;
+
+    /* Muted Earth Tones */
+    --muted: 48 15% 92%;
+    --muted-foreground: 120 15% 45%;
+
+    /* Government Standard Colors */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 48 15% 88%;
+    --input: 48 15% 88%;
+    --ring: 85 45% 25%;
+
+    /* Agricultural Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(200 80% 85%), hsl(85 45% 25%));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(48 20% 97%));
+    --gradient-harvest: linear-gradient(90deg, hsl(45 85% 75%), hsl(55 75% 65%));
+    
+    /* Professional Shadows */
+    --shadow-soft: 0 2px 8px hsl(85 45% 25% / 0.1);
+    --shadow-medium: 0 4px 16px hsl(85 45% 25% / 0.15);
+    --shadow-strong: 0 8px 32px hsl(85 45% 25% / 0.2);
+    
+    /* Smooth Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --radius: 0.5rem;
+
+    /* Sidebar Variables */
+    --sidebar-background: 48 20% 97%;
+    --sidebar-foreground: 120 25% 15%;
+    --sidebar-primary: 85 45% 25%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 48 15% 92%;
+    --sidebar-accent-foreground: 85 45% 25%;
+    --sidebar-border: 48 15% 88%;
+    --sidebar-ring: 85 45% 25%;
+  }
+
+  .dark {
+    /* Dark Agricultural Theme */
+    --background: 120 25% 8%;
+    --foreground: 48 20% 92%;
+
+    --card: 120 20% 12%;
+    --card-foreground: 48 20% 92%;
+
+    --popover: 120 20% 12%;
+    --popover-foreground: 48 20% 92%;
+
+    /* Light Forest Green for Dark Mode */
+    --primary: 85 55% 65%;
+    --primary-foreground: 120 25% 8%;
+
+    /* Dark Earth Tones */
+    --secondary: 25 15% 20%;
+    --secondary-foreground: 45 85% 75%;
+
+    --muted: 120 15% 15%;
+    --muted-foreground: 120 15% 65%;
+
+    /* Golden Harvest in Dark */
+    --accent: 45 75% 60%;
+    --accent-foreground: 120 25% 8%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 48 20% 92%;
+
+    --border: 120 15% 18%;
+    --input: 120 15% 18%;
+    --ring: 85 55% 65%;
+
+    --sidebar-background: 120 25% 8%;
+    --sidebar-foreground: 48 20% 92%;
+    --sidebar-primary: 85 55% 65%;
+    --sidebar-primary-foreground: 120 25% 8%;
+    --sidebar-accent: 120 15% 15%;
+    --sidebar-accent-foreground: 48 20% 92%;
+    --sidebar-border: 120 15% 18%;
+    --sidebar-ring: 85 55% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
+
+@layer components {
+  /* Agricultural Component Styles */
+  .hero-gradient {
+    background: var(--gradient-hero);
+  }
+  
+  .card-gradient {
+    background: var(--gradient-card);
+  }
+  
+  .harvest-gradient {
+    background: var(--gradient-harvest);
+  }
+  
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+  
+  .shadow-medium {
+    box-shadow: var(--shadow-medium);
+  }
+  
+  .shadow-strong {
+    box-shadow: var(--shadow-strong);
+  }
+  
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+  
+  .transition-bounce {
+    transition: var(--transition-bounce);
+  }
+}
